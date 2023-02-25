@@ -17,3 +17,4 @@ A modding tutorial for KSP2 + Space Warp
     * Provide the location to the KSP2 DLL when it asks
 3. Open up the .csproj file it generates under the project subfolder
 4. Look at the other pages on this wiki for the documentation of the separate files
+5. Switch Initialize() in the mod.cs file generated to OnInitialized() (Fixed in next version)
