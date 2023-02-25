@@ -12,7 +12,7 @@ The modinfo.json file for a mod follows the following structure
             "id": "example_dependency",
             "version": {
                 "min": "0.0.1",
-                "max": "*", //any field in the semantic version can be replaced with star, or if there is no ., the '*' is implied
+                "max": "*" //any field in the semantic version can be replaced with star, or if there is no ., the '*' is implied
             }
         },
         .
