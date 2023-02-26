@@ -17,6 +17,13 @@ To create a new field do the following (this creates an input/toggle field in th
 [ConfigDefaultValue(3)] // Optional
 public int name;
 ```
+## Configuration Sections
+
+```cs
+[ConfigSection("folder/in/menu")]
+[ConfigField("name")]
+...
+```
 
 ## Getting The Configuration From Your Mod
 
