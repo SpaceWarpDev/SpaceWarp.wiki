@@ -32,6 +32,7 @@ using SpaceWarp.API.Configuration;
 .
 .
 .
+ManagerLocator.TryGet(out ConfigurationManager configManager);
 Config conf = null; //Config is the name of your configuration class
-if (ConfigurationManager.TryGet("mod_id",out var config)) conf = (Config)conf.configObject;
+if (configManager.TryGet("mod_id",out var config)) conf = (Config)conf.configObject;
 ```
