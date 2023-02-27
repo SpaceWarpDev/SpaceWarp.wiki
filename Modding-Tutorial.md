@@ -19,6 +19,6 @@ A modding tutorial for KSP2 + Space Warp
 3. Open up the .csproj file it generates under the project subfolder
 4. Look at the other pages on this wiki for the documentation of the separate files
 5. Switch Initialize() in the mod.cs file generated to OnInitialized() (Fixed in next version)
-### For on the go compiled mods
+### For Roslyn compiled mods
 Fork this template
 [Space Warp Example Mod Template](https://github.com/cheese3660/Space-Warp-Example-Mod-Template)
