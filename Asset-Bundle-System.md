@@ -1,5 +1,7 @@
 # Asset Bundle Loading System
 As of 0.2.0 Space Warp provides an asset bundle loader that loads and caches all assets under `SpaceWarp/assets/bundles` for internal Space Warp assets and `ModFolder/assets/bundles`
+
+Asset bundles must have a .bundle extension
 ## Imports
 `using SpaceWarp.API.AssetBundles`
 ## Methods
